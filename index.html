@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102c28">
+<meta name="theme-color" content="#b94750">
 <meta name="description" content="Una carta de Navidad para Mizu, con cariño de Ari.">
 <title>Una Navidad para Mizu</title>
+<meta property="og:title" content="Una Navidad para Mizu">
+<meta property="og:description" content="Ari te escribió algo para esta Navidad. Ábrelo con calma 🎄">
+<meta property="og:site_name" content="Una carta de Navidad">
+<meta property="og:image" content="https://regalo-8f6e9.web.app/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{--forest:#0b2824;--pine:#16483b;--pine2:#23614d;--red:#a83e49;--gold:#efd28b;--cream:#fff9ed;--ink:#49382f;
 --ease-out:cubic-bezier(.2,.8,.2,1);--ease-spring:cubic-bezier(.34,1.56,.64,1);--ease-io:cubic-bezier(.65,0,.35,1)}
@@ -90,6 +99,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 .envelope-button:focus-visible{outline:2px solid var(--gold);outline-offset:12px;border-radius:12px}
 .env-back{position:absolute;inset:0;background:#8d303c;border-radius:8px;box-shadow:inset 0 -8px 0 #692630}
 .env-letter{position:absolute;z-index:1;left:7%;right:7%;bottom:9px;height:154px;border-radius:4px;background:var(--cream);color:#9b3c48;display:flex;align-items:flex-start;justify-content:center;padding-top:20px;font-size:20px;box-shadow:0 0 0 1px #e7d8bd;transition:transform .75s var(--ease-io),box-shadow .8s}
+.env-letter>span:first-child{font:600 26px/1.15 "Dancing Script",Georgia,serif}
 .env-letter{flex-direction:column;align-items:center;gap:7px}
 .el-rule{color:#c9a256;font-size:11px;letter-spacing:.5em;margin-right:-.5em}
 .el-from{font-size:13px;font-style:italic;color:#8e5a52}
@@ -114,19 +124,19 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 #letter{display:none;opacity:0;transition:opacity .6s ease;outline:none;scroll-margin-top:18px}
 #letter.visible{display:block}
 #letter.show{opacity:1}
-.letter-card{position:relative;overflow:hidden;background:var(--cream);color:var(--ink);border-radius:10px;padding:clamp(25px,6vw,52px);box-shadow:0 28px 75px #0006}
+.letter-card{position:relative;overflow:hidden;border:8px solid transparent;background:linear-gradient(var(--cream),var(--cream)) padding-box,repeating-linear-gradient(-45deg,#b8434e 0 14px,#fff9ed 14px 22px,#2f6b52 22px 36px,#fff9ed 36px 44px) border-box;color:var(--ink);border-radius:10px;padding:clamp(25px,6vw,52px);box-shadow:0 28px 75px #0006}
 .letter-card:before{content:"";position:absolute;inset:11px;border:1px solid #d9c9a8;border-radius:5px;pointer-events:none}
 .letter-card:after{content:"";position:absolute;width:210px;height:210px;right:-105px;top:-105px;border-radius:50%;background:radial-gradient(circle,#ead6a366,transparent 70%);pointer-events:none;animation:glowDrift 14s ease-in-out infinite alternate}
 @keyframes glowDrift{to{transform:translate(-36px,30px) scale(1.25)}}
 .letter-inner{position:relative;z-index:1}
 .letter-top{text-align:center;color:#a34a4d;font:10px system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-bottom:23px}
-.letter-title{text-align:center;color:#943c47;font-size:31px;font-weight:400;margin:0 0 28px}
+.letter-title{text-align:center;color:#943c47;font:500 40px/1.2 "Dancing Script",Georgia,serif;margin:0 0 28px}
 .letter-inner p{font-size:clamp(16px,2.4vw,18px);line-height:1.9;margin:0 0 18px}
 .reveal{opacity:0;transform:translateY(16px);filter:blur(3px);transition:opacity 1.1s var(--ease-out),transform 1.1s var(--ease-out),filter 1.1s var(--ease-out);transition-delay:var(--rd,0s)}
 .reveal.in{opacity:1;transform:none;filter:none}
 .letter-inner strong{color:#8e3540}
 .signature{margin-top:30px!important;text-align:right;color:#8e3540;line-height:1.7!important}
-.signature span{display:block;width:fit-content;margin-left:auto;font-size:25px;font-style:italic;margin-top:7px;clip-path:inset(-20% 100% -20% 0);transition:clip-path 2s .7s cubic-bezier(.5,0,.2,1)}
+.signature span{display:block;width:fit-content;margin-left:auto;font:600 32px/1.2 "Dancing Script",Georgia,serif;margin-top:7px;clip-path:inset(-20% 100% -20% 0);transition:clip-path 2s .7s cubic-bezier(.5,0,.2,1)}
 .signature.in span{clip-path:inset(-20% -6% -20% 0)}
 .postscript{text-align:center;margin:25px auto 0;color:#f3dca2;font-size:17px;font-style:italic;line-height:1.8}
 .surprise,.close-btn{display:block;margin:24px auto 0;padding:13px 19px;border:1px solid #e8cd89;border-radius:99px;background:#ffffff12;color:#fff0d1;font:13px system-ui,sans-serif;cursor:pointer;transition:transform .3s var(--ease-spring),background .3s,box-shadow .3s}
@@ -140,6 +150,16 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 .close-btn{margin-top:22px;padding:10px 17px;border-color:#d8bd7c;border-radius:30px}
 .footer{text-align:center;color:#c9c0a9;font:11px system-ui,sans-serif;margin:36px 0 0}
 
+/* ---------- Detalles navideños: acebo, borde de correo festivo y paisaje nevado ---------- */
+.holly{position:absolute;pointer-events:none;filter:drop-shadow(0 2px 2px #0004)}
+.env-holly{z-index:5;left:50%;top:54%;width:100px;height:62px;translate:-50% -88%;transition:opacity .35s}
+.envelope.opening .env-holly{opacity:0}
+.card-holly{left:16px;bottom:14px;width:72px;height:45px;rotate:-14deg;z-index:1}
+.scene{position:relative;z-index:1;display:block;width:100%;height:150px;margin-top:-20px}
+.scene circle{animation:treeLight 1.6s ease-in-out infinite alternate}
+.scene circle:nth-of-type(2n){animation-delay:-.8s}.scene circle:nth-of-type(3n){animation-duration:2.3s}
+@keyframes treeLight{from{opacity:.35}to{opacity:1}}
+
 /* ---------- Confeti y ondas (animados desde JS) ---------- */
 .confetti{position:fixed;left:0;top:0;z-index:8;pointer-events:none;line-height:1;will-change:transform,opacity}
 .ring{position:fixed;z-index:7;width:340px;height:340px;border-radius:50%;border:1.5px solid #efd28bcc;box-shadow:0 0 40px #efd28b55,inset 0 0 40px #efd28b33;pointer-events:none}
@@ -149,6 +169,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="holly" viewBox="0 0 64 40"><path fill="#2f6b52" d="M30 22C24 12 14 8 2 10c4 3 3 7 7 8-3 2-2 6-6 8 11 3 21 1 27-4z"/><path fill="#3d8063" d="M34 22c6-10 16-14 28-12-4 3-3 7-7 8 3 2 2 6 6 8-11 3-21 1-27-4z"/><circle cx="27" cy="25" r="5" fill="#c33d4a"/><circle cx="37" cy="26" r="5" fill="#d64b57"/><circle cx="32" cy="18" r="5" fill="#b8343f"/><circle cx="30.5" cy="16.5" r="1.4" fill="#fff9"/></symbol></svg>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <canvas id="snow" aria-hidden="true"></canvas><div id="sparkles" aria-hidden="true"></div>
 <audio id="bgm" loop preload="auto"><source src="cancion.mp3"><source src="canción.mp3"><source src="Cancion.mp3"><source src="cancion.mp3.mp3"><source src="cancion.m4a"></audio>
@@ -162,7 +183,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 </header>
 
 <section class="counter">
-<div class="counter-label">Pensamientos para Mizu</div>
+<div class="counter-label">Mis Pensamientos sobre Mizu</div>
 <div class="count" id="count">0</div>
 <div class="count-note">Y todavía quedan muchos más por contar ✨</div>
 <span class="sr" id="countLive" aria-live="polite"></span>
@@ -173,7 +194,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 <button class="envelope-button" id="openBtn" aria-label="Abrir la carta de Navidad" aria-expanded="false">
 <span class="env-glow" aria-hidden="true"></span>
 <div class="envelope" id="envelope">
-<div class="env-back"></div><div class="env-letter"><span>Una carta para Mizu ♡</span><span class="el-rule" aria-hidden="true">✦ ❄ ✦</span><span class="el-from">De Ari, para esta Navidad</span><span class="el-lines" aria-hidden="true"></span></div><div class="env-front"></div><div class="env-flap"></div><div class="seal" id="seal">✦</div>
+<div class="env-back"></div><div class="env-letter"><span>Una carta para Mizu ♡</span><span class="el-rule" aria-hidden="true">✦ ❄ ✦</span><span class="el-from">De Ari, para esta Navidad</span><span class="el-lines" aria-hidden="true"></span></div><div class="env-front"></div><div class="env-flap"></div><svg class="holly env-holly" aria-hidden="true"><use href="#holly"/></svg><div class="seal" id="seal">✦</div>
 </div>
 </button>
 <p class="hint" id="hint">Hay algo que quería decirte. Toca el sobre para abrirlo.</p>
@@ -181,7 +202,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 </section>
 
 <article id="letter" tabindex="-1">
-<div class="letter-card"><div class="letter-inner">
+<div class="letter-card"><svg class="holly card-holly" aria-hidden="true"><use href="#holly"/></svg><div class="letter-inner">
 <div class="letter-top reveal">Con cariño, en esta Navidad</div>
 <h2 class="letter-title reveal">Querido Mizu,</h2>
 <p class="reveal">No sé si alguna vez te he dicho lo suficiente lo feliz que estoy de haberte conocido. A veces las personas llegan sin hacer demasiado ruido y, aun así, terminan ocupando un lugar muy especial en nuestros días. Tú te has convertido en una de esas personas para mí.</p>
@@ -200,6 +221,7 @@ h1 .w{display:inline-block;animation:wordIn 1.4s calc(.4s + var(--i)*.17s) var(-
 </article>
 <footer class="footer">Una pequeña carta hecha con cariño · Navidad</footer>
 </main>
+<svg class="scene" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><symbol id="tree" viewBox="0 0 40 64"><path d="M20 0 9 18h6L5 34h7L0 52h40L28 34h7L25 18h6z" fill="#0d3229"/><rect x="17" y="52" width="6" height="12" fill="#0a2520"/></symbol></defs><path d="M0 95C150 70 300 80 450 92S750 70 900 84s200-6 300 2v64H0z" fill="#c6d8cf" opacity=".5"/><use href="#tree" x="70" y="40" width="30" height="48"/><use href="#tree" x="160" y="28" width="44" height="70"/><use href="#tree" x="230" y="46" width="26" height="42"/><use href="#tree" x="380" y="34" width="36" height="58"/><use href="#tree" x="470" y="22" width="48" height="77"/><use href="#tree" x="570" y="6" width="60" height="96"/><use href="#tree" x="650" y="30" width="40" height="64"/><use href="#tree" x="720" y="44" width="28" height="45"/><use href="#tree" x="840" y="26" width="44" height="70"/><use href="#tree" x="930" y="42" width="30" height="48"/><use href="#tree" x="1040" y="30" width="40" height="64"/><use href="#tree" x="1130" y="46" width="26" height="42"/><circle cx="592" cy="40" r="2.6" fill="#ff5a5f"/><circle cx="608" cy="52" r="2.6" fill="#ffd36b"/><circle cx="588" cy="66" r="2.6" fill="#6cb8ff"/><circle cx="612" cy="76" r="2.6" fill="#5fdc8a"/><circle cx="594" cy="88" r="2.6" fill="#ffa45c"/><circle cx="618" cy="92" r="2.6" fill="#ff5a5f"/><text x="600" y="12" text-anchor="middle" font-size="20" fill="#ffd36b">✦</text><path d="M0 120c200-16 380-8 600-4s400-12 600-2v36H0z" fill="#eef4f0"/></svg>
 
 <!-- Interfaz y animaciones: script normal, no depende de Firebase -->
 <script>
@@ -293,12 +315,13 @@ const modes=[
   {ms:7800,tick:1300,fade:1,f:p=>i=>(i+p)%2===0},
   {ms:6000,tick:75,f:p=>i=>((i-p)%14+14)%14<8}
 ];
-let mi=0;
-function runLights(){const m=modes[mi],end=performance.now()+m.ms;let p=0;gl.classList.toggle("fade",!!m.fade);
-  (function t(){const on=m.f(p++);bulbs.forEach((b,i)=>b.classList.toggle("off",!on(i)));if(performance.now()<end)setTimeout(t,m.tick);else{mi=(mi+1)%modes.length;setTimeout(runLights,m.tick)}})()}
+let mi=0,lt=0;
+const party={ms:3400,tick:90,f:p=>p<10?()=>p%2===0:i=>(i+p)%4<2}; /* al abrir el sobre: destellos y persecución rápida */
+function runLights(special){const m=special||modes[mi],end=performance.now()+m.ms;let p=0;clearTimeout(lt);gl.classList.toggle("fade",!!m.fade);
+  (function t(){const on=m.f(p++);bulbs.forEach((b,i)=>b.classList.toggle("off",!on(i)));if(performance.now()<end)lt=setTimeout(t,m.tick);else{if(!special)mi=(mi+1)%modes.length;lt=setTimeout(()=>runLights(),m.tick)}})()}
 buildGarland();
 addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(buildGarland,150)});
-if(!reduce)setTimeout(runLights,2600+bulbs.length*35);
+if(!reduce)lt=setTimeout(()=>runLights(),2600+bulbs.length*35);
 
 /* ---------- Sin selección ni copia de texto ---------- */
 ["selectstart","copy","cut","dragstart"].forEach(t=>document.addEventListener(t,e=>e.preventDefault()));
@@ -312,6 +335,9 @@ function playMusic(){if(!bgm.paused){fadeTo(VOL);return}bgm.volume=0;bgm.play().
 function pauseMusic(){if(!bgm.paused)fadeTo(0,()=>bgm.pause())}
 const srcs=bgm.querySelectorAll("source");
 srcs[srcs.length-1].addEventListener("error",()=>console.warn("No se encontró la canción: pon cancion.mp3 en la misma carpeta que index.html"));
+
+let resumeOnShow=false;
+document.addEventListener("visibilitychange",()=>{if(document.hidden){resumeOnShow=!bgm.paused;if(resumeOnShow){clearInterval(fadeT);bgm.pause()}}else if(resumeOnShow&&state==="open"){resumeOnShow=false;playMusic()}});
 
 /* ---------- Sobre, carta y revelado ---------- */
 const envelope=$("envelope"),area=$("envelopeArea"),letter=$("letter"),btn=$("openBtn"),seal=$("seal"),msg=$("surpriseMessage"),sBtn=$("surpriseBtn");
@@ -330,6 +356,8 @@ btn.addEventListener("click",()=>{
   btn.setAttribute("aria-expanded","true");
   envelope.classList.add("opening");
   playMusic();
+  if(!reduce)runLights(party);
+  if(navigator.vibrate)navigator.vibrate(25);
   const r=seal.getBoundingClientRect();
   burst(r.left+r.width/2,r.top+r.height/2,38);
   setTimeout(()=>{
